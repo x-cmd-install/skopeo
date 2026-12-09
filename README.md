@@ -37,7 +37,7 @@ Total: **837,481** lines of code across **3123** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,460 · **Forks**: 963 · **Open issues**: 889 · **Contributors**: 157
+- **Stars**: 11,467 · **Forks**: 963 · **Open issues**: 889 · **Contributors**: 157
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **837,481** lines of code across **3123** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 10 | 2 | 1 | 0 | 6 |
-| last60d | 2026-10-09 | 4 | 28 | 12 | 5 | 0 | 28 |
-| 90d | 2026-09-09 | 6 | 45 | 12 | 5 | 0 | 45 |
-| last180d | 2026-06-11 | 7 | 105 | 13 | 20 | 7 | 118 |
-| 360d | 2025-12-13 | 18 | 179 | 15 | 44 | 10 | 197 |
-| last720d | 2024-12-18 | 22 | 363 | 23 | 107 | 18 | 760 |
+| 30d | 2026-11-09 | 4 | 9 | 2 | 1 | 0 | 6 |
+| last60d | 2026-10-10 | 4 | 28 | 12 | 5 | 0 | 28 |
+| 90d | 2026-09-10 | 6 | 43 | 12 | 5 | 0 | 45 |
+| last180d | 2026-06-12 | 7 | 105 | 13 | 20 | 7 | 118 |
+| 360d | 2025-12-14 | 18 | 178 | 15 | 44 | 10 | 197 |
+| last720d | 2024-12-19 | 22 | 363 | 23 | 107 | 18 | 760 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for skopeo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:17:58Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:48:29Z._
