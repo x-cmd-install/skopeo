@@ -14,11 +14,11 @@ x install skopeo
 
 ## Code insight
 
-Total: **837,590** lines of code across **3122** files in the top 5 languages.
+Total: **837,582** lines of code across **3122** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 606,298 | 144,287 | 80,515 | 2987 |
+| Go | 606,290 | 144,287 | 80,514 | 2987 |
 | C | 177,416 | 77,446 | 15,724 | 8 |
 | AssemblyGAS | 43,847 | 1,974 | 3,829 | 92 |
 | CHeader | 5,721 | 12,998 | 1,037 | 14 |
@@ -33,26 +33,26 @@ Total: **837,590** lines of code across **3122** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.25.2` (2026-11-16)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
-- **Stars**: 11,475 · **Forks**: 963 · **Open issues**: 889 · **Contributors**: 157
+- **Stars**: 11,474 · **Forks**: 963 · **Open issues**: 889 · **Contributors**: 157
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 1691 · **Open PRs**: 26 · **Closed issues**: 839 · **Open issues**: 50 · **Commits**: 3775
+- **Releases**: 96 · **Merged PRs**: 1692 · **Open PRs**: 25 · **Closed issues**: 840 · **Open issues**: 49 · **Commits**: 3777
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 8 | 3 | 1 | 0 | 8 |
-| last60d | 2026-10-13 | 4 | 30 | 12 | 5 | 0 | 30 |
-| 90d | 2026-09-13 | 6 | 45 | 12 | 5 | 0 | 47 |
-| last180d | 2026-06-15 | 7 | 107 | 13 | 20 | 7 | 120 |
-| 360d | 2025-12-17 | 18 | 180 | 15 | 44 | 10 | 199 |
-| last720d | 2024-12-22 | 22 | 364 | 23 | 107 | 18 | 764 |
+| 30d | 2026-11-13 | 1 | 8 | 2 | 1 | 0 | 5 |
+| last60d | 2026-10-14 | 4 | 31 | 11 | 5 | 0 | 28 |
+| 90d | 2026-09-14 | 6 | 46 | 11 | 5 | 0 | 39 |
+| last180d | 2026-06-16 | 7 | 107 | 12 | 21 | 6 | 116 |
+| 360d | 2025-12-18 | 18 | 181 | 14 | 45 | 9 | 200 |
+| last720d | 2024-12-23 | 22 | 365 | 22 | 108 | 17 | 765 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for skopeo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:44:18Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:38:11Z._
