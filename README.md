@@ -47,12 +47,12 @@ Total: **837,582** lines of code across **3122** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 7 | 2 | 0 | 0 | 5 |
-| last60d | 2026-10-16 | 4 | 28 | 11 | 5 | 0 | 28 |
-| 90d | 2026-09-16 | 6 | 41 | 11 | 5 | 0 | 39 |
-| last180d | 2026-06-18 | 7 | 106 | 12 | 20 | 6 | 116 |
-| 360d | 2025-12-20 | 18 | 181 | 14 | 45 | 9 | 200 |
-| last720d | 2024-12-25 | 22 | 365 | 22 | 107 | 17 | 764 |
+| 30d | 2026-11-16 | 1 | 6 | 2 | 0 | 0 | 5 |
+| last60d | 2026-10-17 | 4 | 28 | 11 | 5 | 0 | 28 |
+| 90d | 2026-09-17 | 4 | 41 | 11 | 5 | 0 | 39 |
+| last180d | 2026-06-19 | 7 | 106 | 12 | 19 | 6 | 116 |
+| 360d | 2025-12-21 | 18 | 181 | 14 | 45 | 9 | 200 |
+| last720d | 2024-12-26 | 22 | 365 | 22 | 107 | 17 | 764 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for skopeo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:38:35Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:28:58Z._
