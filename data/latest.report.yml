@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.25.2"
   latestRelease: "v1.25.2"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:51:13Z
+  collectedAt: 2027-01-02T06:08:24Z
 timeline:
   created: 2016-03-07
   lastCommit: 2026-12-12
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-11-16
   lastPrerelease: 
 popularity:
-  star: 11512
+  star: 11513
   watcher: 95
   fork: 968
   release: 96
@@ -30,63 +30,63 @@ language:
 totalBytes: 393270
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 3
-    openPR: 4
+    openPR: 3
     closedIssue: 0
     openIssue: 3
     commit: 3
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 4
-    mergedPR: 16
-    openPR: 6
+    mergedPR: 15
+    openPR: 5
     closedIssue: 2
     openIssue: 3
     commit: 14
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 4
     mergedPR: 34
-    openPR: 15
+    openPR: 14
     closedIssue: 5
     openIssue: 3
     commit: 34
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 7
     mergedPR: 102
-    openPR: 16
+    openPR: 15
     closedIssue: 18
     openIssue: 8
     commit: 112
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 18
-    mergedPR: 181
-    openPR: 18
-    closedIssue: 45
+    mergedPR: 179
+    openPR: 17
+    closedIssue: 42
     openIssue: 11
     commit: 196
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 22
     mergedPR: 358
-    openPR: 26
+    openPR: 25
     closedIssue: 101
     openIssue: 19
-    commit: 753
+    commit: 752
 total:
   release: 96
   mergedPR: 1692
-  openPR: 29
+  openPR: 28
   closedIssue: 840
   openIssue: 52
   commit: 3777
 ---
 path: /home/runner/.x-repo/github.com/podman-container-tools/skopeo
-collectedAt: 2027-01-01T06:51:20Z
+collectedAt: 2027-01-02T06:08:31Z
 loc:
   Go:
     code: 606290
