@@ -37,22 +37,22 @@ Total: **837,582** lines of code across **3122** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,512 · **Forks**: 968 · **Open issues**: 892 · **Contributors**: 157
+- **Stars**: 11,513 · **Forks**: 968 · **Open issues**: 892 · **Contributors**: 157
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 1692 · **Open PRs**: 29 · **Closed issues**: 840 · **Open issues**: 52 · **Commits**: 3777
+- **Releases**: 96 · **Merged PRs**: 1692 · **Open PRs**: 28 · **Closed issues**: 840 · **Open issues**: 52 · **Commits**: 3777
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 3 | 4 | 0 | 3 | 3 |
-| last60d | 2026-11-02 | 4 | 16 | 6 | 2 | 3 | 14 |
-| 90d | 2026-10-03 | 4 | 34 | 15 | 5 | 3 | 34 |
-| last180d | 2026-07-05 | 7 | 102 | 16 | 18 | 8 | 112 |
-| 360d | 2026-01-06 | 18 | 181 | 18 | 45 | 11 | 196 |
-| last720d | 2025-01-11 | 22 | 358 | 26 | 101 | 19 | 753 |
+| 30d | 2026-12-03 | 0 | 3 | 3 | 0 | 3 | 3 |
+| last60d | 2026-11-03 | 4 | 15 | 5 | 2 | 3 | 14 |
+| 90d | 2026-10-04 | 4 | 34 | 14 | 5 | 3 | 34 |
+| last180d | 2026-07-06 | 7 | 102 | 15 | 18 | 8 | 112 |
+| 360d | 2026-01-07 | 18 | 179 | 17 | 42 | 11 | 196 |
+| last720d | 2025-01-12 | 22 | 358 | 25 | 101 | 19 | 752 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for skopeo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:51:40Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:08:51Z._
